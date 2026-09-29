@@ -876,7 +876,7 @@ static int ipc_shmem_irq_remove(struct platform_device *pdev)
 }
 
 static const struct of_device_id ipc_shmem_irq_of_match[] = {
-    { .compatible = "qcom,ipcc-self-ping"},
+    { .compatible = "qcom,ipcc-self-ping-audiolite"},
     {}
 };
 MODULE_DEVICE_TABLE(of, ipc_shmem_irq_of_match);
